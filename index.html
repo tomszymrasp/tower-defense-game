@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medieval Tower Defense</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #2c1810;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Courier New', monospace;
+        }
+        
+        #gameCanvas {
+            border: 2px solid #8b4513;
+            background-color: #228b22;
+        }
+        
+        #gameContainer {
+            text-align: center;
+        }
+        
+        h1 {
+            color: #daa520;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <h1>Medieval Tower Defense</h1>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
