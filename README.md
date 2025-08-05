@@ -13,6 +13,13 @@ A classic tower defense game featuring:
 - Resource management and scoring system
 - Particle effects and audio feedback
 
+### Gameplay Preview
+
+<video width="800" controls>
+  <source src="assets/gameplay-prev.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 ## Development Approach
 
 This project demonstrates modern AI-assisted game development using:
