@@ -15,10 +15,7 @@ A classic tower defense game featuring:
 
 ### Gameplay Preview
 
-<video width="800" controls>
-  <source src="assets/gameplay-prev.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+![Gameplay Preview](assets/gameplay-prev.gif)
 
 ## Development Approach
 
